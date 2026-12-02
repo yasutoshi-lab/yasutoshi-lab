@@ -18,12 +18,4 @@
 
 <img src="./assets/tech-stack.svg" width="100%" alt="Tech Stack — AI / LLM: PyTorch, Hugging Face Transformers, DeepSpeed, Accelerate, vLLM, Ollama, Weights &amp; Biases. Languages: Python, JavaScript, HTML / CSS, Bash, PowerShell. Frameworks: Next.js, FastAPI. Cloud: AWS, Azure, GCP. Container / IaC: Docker, Docker Compose, Kubernetes (K8s / K3s), Terraform. Web / Data / Monitoring: Nginx, Apache, PostgreSQL, SQLite, Redis, Zabbix. DevOps / Coding: Git, GitHub, GitHub Actions, Claude Code, Codex. Security: Kali Linux, Burp Suite, Nmap, Wireshark.">
 
-<img src="./assets/activity-title.svg" width="100%" alt="GitHub Activity">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yasutoshi-lab/yasutoshi-lab/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yasutoshi-lab/yasutoshi-lab/output/github-contribution-grid-snake.svg">
-  <img alt="Contribution graph" src="https://raw.githubusercontent.com/yasutoshi-lab/yasutoshi-lab/output/github-contribution-grid-snake-dark.svg" width="100%">
-</picture>
-
 <img src="./assets/footer.svg" width="100%" alt="Thank you for visiting!">
